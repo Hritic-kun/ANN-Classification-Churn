@@ -50,6 +50,7 @@ This project predicts **customer churn** using a **Deep Learning (ANN)** model a
 ---
 
 # 🧪 Streamlit App Overview  
+link to visit the site: https://ann-classification-churn-dut4xkk9mym3vjdmlwhhqn.streamlit.app/
 
 Streamlit app:
 
